@@ -24,3 +24,8 @@ trending-agent-research-2026-10-04/research/drafts/
 # Downloaded third-party source snapshots
 trending-agent-research-2026-10-04/research/*/source/
 trending-agent-research-2026-10-04/research/*/source.tar.gz
+
+# VitePress and Node
+node_modules/
+.vitepress/cache/
+.vitepress/dist/

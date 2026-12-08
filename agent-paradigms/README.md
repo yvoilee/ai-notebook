@@ -6,7 +6,7 @@
 >
 > 背景研究报告：[`../开源-Agent-Harness-项目梳理-2026-08.md`](../开源-Agent-Harness-项目梳理-2026-08.md)
 >
-> 设计规格：[`../docs/superpowers/specs/2026-08-30-agent-paradigms-learning-series-design.md`](../docs/superpowers/specs/2026-08-30-agent-paradigms-learning-series-design.md)
+> 设计规格：[`../docs/superpowers/specs/2026-08-30-agent-paradigms-learning-series-design.md`](https://github.com/yvoilee/ai-notebook/blob/main/docs/superpowers/specs/2026-08-30-agent-paradigms-learning-series-design.md)
 
 ---
 
